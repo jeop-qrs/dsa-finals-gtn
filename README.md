@@ -1,4 +1,4 @@
-# NumGuess – Number Guessing Game (Python)
+# NumGuess – Guess the Number (Python)
 
 ## Project Description
 NumGuess is a terminal-based number guessing game developed in Python.
@@ -25,7 +25,7 @@ Attempts: Infinite
 - Run the program using:
 
 ```bash
-   python numguess.py
+   python gtn.py
 ```
 
 ## Game Flow
